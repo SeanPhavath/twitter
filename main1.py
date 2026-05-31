@@ -3,8 +3,8 @@ import random, time
 
 if __name__ == "__main__":
     print("✅ Running session")
-    driver = setup("cookie1")
+    driver = setup("NathGunaw275")
     smooth_scroll(driver)
-    # work(driver,"DarkHoourX7443")
+    # work(driver,"NathGunaw275")
     
-#https://x.com/DarkHourX7443
+#https://x.com/NathGunaw275
